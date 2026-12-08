@@ -108,12 +108,11 @@ At this point, the project should be open in your application. Once open, do the
 1. Connect your microcontroller to your device via USB cable.
 2. Select **Project** from the menu bar.
 3. Select **Build All** from the dropdown.
-4. Fix any compile errors that appear on the terminal. If set up correctly, there should be none.
-5. Click **Run** from the menu bar.
-6. Click **Run As** and select **STM32 [your microcontroller] C/C++ Application**.
-7. Disconnect your microcontroller.
-
-![Build an Run](images/Build&Run.gif)
+4. Fix any compile errors that appear on the terminal. If set up correctly, you should get the following output when buidling your code.
+![BuildingYourCode](images/BuildCode.gif)
+6. Click **Run** from the menu bar.
+7. Click **Run As** and select **STM32 [your microcontroller] C/C++ Application**.
+8. Disconnect your microcontroller.
 
 Congratulations, your microcontroller is now flashed! As long as your microcontroller is powered, it will run the code you just flashed to it. For this project, we used a phone charger to power the microcontrollers, but other power options exist.
 
