@@ -101,7 +101,7 @@ Use the following steps to flash your microcontroller:
 6. Select the downloaded file as the import source.
 7. Click **Finish**.
 
-![FImport files](images/ImportingFiles.gif)
+![Import files](images/BuildAndRun.gif)
 
 At this point, the project should be open in your application. Once open, do the following:
 
