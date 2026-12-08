@@ -152,13 +152,13 @@ Congratulations, your fitness board and labyrinth are now tared and connected. T
 
 This section serves to highlight how the fitness board and maze interact at a software level, with a specific emphasis placed on the maze side control logic.
 
-## 5.1 High Level Software System Overview
+## 5.1 Fitness Board System Architecture
 
-![software overview](images/SystemSoftwareArchitecutre.png)
+![software overview](images/FitnessBoardSysArch.pdf)
 
-## 5.2 Labyrinth Control Flow
+## 5.2 Labyrinth System Architecture
 
-![Maze state contorl](images/MazeStateControlDiagram.png)
+![Maze state contorl](images/MazeSystemArch.pdf)
 
 # 6. Frequently Asked Questions (FAQs)
 
