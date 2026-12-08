@@ -1,4 +1,14 @@
-# University of Michigan EECS 373: Weight Controlled Labyrinth (Team 12)
+<table>
+  <tr>
+    <td valign="middle" width="200">
+      <img src="images/SwayPlay.png" alt="SwayPlay Logo" width="200" />
+    </td>
+    <td valign="middle">
+      <h1> SwayPlay: A Weight Controlled Labyrinth Game </h1>
+       <h3> University of Michigan EECS 373, Team 12 </h3>
+    </td>
+  </tr>
+</table>
 
 ## Project Description
 
@@ -11,24 +21,22 @@ The goal of the project is to create a physical, responsive labyrinth that trans
 ## Table of Contents
 
 1. [Required Software & Hardware](#1-required-software--hardware)  
-   1.1. [Software](#11-software)  
-   1.1.1. [Software: Non-Mac Users Only](#111-software-non-mac-users-only)  
-   1.2. [Hardware](#12-hardware)  
-   1.2.1. [Fitness Board Hardware](#121-fitness-board-hardware)  
-   1.2.2. [Labyrinth Hardware](#122-labyrinth-hardware)  
-   1.2.3. [Hardware System Architecture](#123-hardware-system-architecture)  
+   - 1.1. [Software](#11-software)  
+   - 1.2. [Hardware](#12-hardware)
+       -   1.2.1. [System Hardware Requirements](#121-system-hardware-requirements)  
+       -   1.2.1. [Hardware System Architecture](#122-hardware-system-architecture)  
 
 2. [Running the Project](#2-running-the-project)  
-   2.1. [Flashing the Microcontrollers](#21-flashing-the-microcontrollers)  
-   2.2. [Taring the Fitness Board](#22-taring-the-fitness-board)  
+    -  2.1. [Flashing the Microcontrollers](#21-flashing-the-microcontrollers)  
+    -  2.2. [Taring the Fitness Board](#22-taring-the-fitness-board)  
 
 3. [Feature List](#3-feature-list)  
 
 4. [How to Play](#4-how-to-play)  
 
 5. [System Architecture](#5-system-architecture)  
-   5.1. [High Level System Overview](#51-high-level-system-overview)  
-   5.2. [Labyrinth Control Flow](#52-labyrinth-control-flow)  
+   - 5.1. [High Level System Overview](#51-high-level-system-overview)  
+   - 5.2. [Labyrinth Control Flow](#52-labyrinth-control-flow)  
 
 6. [Frequently Asked Questions (FAQs)](#6-frequently-asked-questions-faqs)  
 
@@ -42,23 +50,9 @@ In order to run this project successfully, there are several highly specific sof
 
 ## 1.1 Software
 
-In order to run, edit, and compile this code you will need to have **STM32CubeIDE 2.0.0** installed. This software can be obtained for free from ST Microcontroller:
+In order to run, edit, and compile this code you will need to have **STM32CubeIDE 2.0.0** installed. This software can be obtained for free from ST Microcontroller: [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
 
-[STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
-
-Once at the landing page, click on the **Get Software** button and follow the instructions that come up on your screen.
-![STMCubeIDE download](images/STMCube.png)
-
-> **NOTE:** If you are a non-Mac user, you will need to install a second software package to launch and edit the configuration of your microcontroller. See [Software: Non-Mac Users Only](#111-software-non-mac-users-only) for more details.
-
-## 1.1.1 Software: Non-Mac Users Only
-
-Due to the way STM32CubeIDE is packaged for non-Mac systems, you will be unable to open, edit, or launch the `.ioc` file that stores the graphical hardware settings for your microcontroller. In order to do so, you must install a second software package, **STM32CubeMX**.
-
-[STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
-
-Once at the landing page, click on the **Get Software** button and follow the instructions that come up on your screen.
-![STMCubeMX download](images/STMMX.png)
+> **NOTE:** If you are a non-Mac user, you will need to install a second software package to launch and edit the configuration of your microcontroller. You will need to download **STM32CubeMX**, which can be obtained for free from ST Microcontroller: [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
 
 ## 1.2 Hardware
 
@@ -66,61 +60,26 @@ This project was run entirely on a custom embedded system architecture, and as s
 
 > **NOTE:** This project was housed inside of a Nintendo Wii Fit Board with the original load cells intact. All other Nintendo electronics were removed and replaced. In order to replicate this project as explained here, you will need to use a Nintendo Wii Fit Board or another commercial fitness board with load cells in the feet.
 
-### 1.2.1 Fitness Board Hardware
+### 1.2.1 System Hardware Requirements
 
 You will need:
 
-- 4 × 50 kg load cells (Nintendo branding if using a Wii Fit Board)
-- 4 × HX711 amplifiers
-- 1 × ESP32-C6 with wireless communication capabilities via Wi-Fi
-- 1 × STM32F401RE microcontroller
+- [50 kg load cells](https://www.sparkfun.com/load-sensor-50kg-generic.html?utm_source=google&utm_medium=cpc&utm_campaign=Generic+%7C+PMax&utm_term=%7Badtype%7D&utm_content=Full+Catalog&gad_source=1&gad_campaignid=17479024039&gbraid=0AAAAADsj4ETyYfBOpwrX5B2uTW5jI4Cfc&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBAj3ts9YJfZeduyZHr8q_wScV8URSl9Us3On0wUJGgY0wKRI9Tja9BoC1PQQAvD_BwE) (Nintendo branding if using a Wii Fit Board), x4
+- [HX711 amplifiers](https://www.adafruit.com/product/5974?gad_source=1&gad_campaignid=23986111167&gbraid=0AAAAADx9JvTPpvqCom2IFwv6n6RB0D6Q2&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBDpnHkuJhdQOR5Xc7hAtJedq1tsxxqCJJUXb8rmrlipXm7B6V8gnehoCB3MQAvD_BwE), x4
+- [ESP32-C6 with wireless communication capabilities via Wi-Fi](https://www.aliexpress.us/item/3256810409880776.html?src=google&snpsid=1&snps=y&src=google&albch=shopping&acnt=752-015-9270&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=_oDc8nzq&gclsrc=aw.ds&albagn=888888&ds_e_adid=825435095663&ds_e_matchtype=search&ds_e_device=c&ds_e_network=g&ds_e_product_group_id=2441360046239&ds_e_product_id=en3256810409880776&ds_e_product_merchant_id=5551326180&ds_e_product_country=US&ds_e_product_language=en&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=24264690609&albag=200652701215&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gad_campaignid=24264690609&gbraid=0AAAAA_eFwRBU4OWa1wq5Ozi22KfaN8pRZ&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBBMferFCDHo6BLvBjmNXk-I7ficoQiBmRE5uKC6--hHleujxvvGRNBoCErMQAvD_BwE&gatewayAdapt=glo2usa), x2
+- [STM32F401RE microcontroller](https://www.digikey.com/en/products/detail/stmicroelectronics/NUCLEO-F401RE/4695525?gclsrc=aw.ds&gad_source=1&gad_campaignid=24216345527&gbraid=0AAAAADrbLljXY40-E9Yr51fs2PaH7L5cr&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBO6vPhE5p4pk0F9ge2Z0sQpjHZCfRTfFXx9klRUWgiFhlZtH4dd-cxoCyL8QAvD_BwE), x1
+- [STM32L4R5ZITXP microcontroller](https://www.digikey.com/en/products/detail/stmicroelectronics/NUCLEO-L4R5ZI/7807685?gclsrc=aw.ds&gad_source=1&gad_campaignid=24216345527&gbraid=0AAAAADrbLljXY40-E9Yr51fs2PaH7L5cr&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBCR71Fh9lnxCDtzw_oeIQbuDZOtzk4naTgMD7mWIKltLTkUzp1D2xRoCHy0QAvD_BwE), x1
+- [Stepper motors (200 steps/rev)](https://www.sparkfun.com/stepper-motor-32-oz-in-200-steps-rev-1200mm-wire.html?utm_source=google&utm_medium=cpc&utm_campaign=Generic+%7C+PMax&utm_term=%7Badtype%7D&utm_content=Brand&gad_source=1&gad_campaignid=17479024039&gbraid=0AAAAADsj4ETyYfBOpwrX5B2uTW5jI4Cfc&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBAzjBKbQakhhm1dQpdZXXa6z9cYqHDgJyuJn-JoJX8v1c-toFH5wXxoCtv0QAvD_BwE), x2
+- [MAX7219 4×8×8 LED matrix display](https://www.amazon.com/HiLetgo-MAX7219-Arduino-Microcontroller-Display/dp/B07FFV537V/ref=pd_lpo_d_sccl_2/146-6670170-4398537?pd_rd_w=5bU2R&content-id=amzn1.sym.4c8c52db-06f8-4e42-8e56-912796f2ea6c&pf_rd_p=4c8c52db-06f8-4e42-8e56-912796f2ea6c&pf_rd_r=5HQHY2EKVPB3TH4T62CY&pd_rd_wg=m9tBL&pd_rd_r=5a84c964-ff1f-40bc-8641-33425fc5c6bb&pd_rd_i=B07FFV537V&psc=1), x1
+- [IR beam break sensor (50 cm)](https://www.dfrobot.com/product-2388.html?srsltid=AY6E961tfiw7zGPnOr_Ih_mdU2VXBHvwmS2gleyds1XtcUBbfMbZ1sHB), x1
+- [Audio jack enabled speaker](https://www.google.com/search?q=old+speaker+w%2F+anm+auidio+jack&rlz=1C1YTUH_enUS1070US1071&oq=old+speaker+w%2F+anm+auidio+jack&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQIRgKGKABMgkIAhAhGAoYoAEyCQgDECEYChigATIJCAQQIRgKGKsCMgkIBRAhGAoYqwIyCQgGECEYChirAjIHCAcQIRiPAjIHCAgQIRiPAtIBCDQzNjNqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CAYSsgUSACKtBQoUMTA2OTQ0ODY5MDkwMTQ0NTE4MjQaEzc5MzI2NDQ1Nzc1MTIzNzU2NTYiEzc5MzI2NDQ1Nzc1MTIzNzU2NTZKAmhnoAEd6gFCVmludGFnZSBTb255IFNycy1wMyBTcGVha2VyIFdhbGttYW4gTWluaSAzLjVtbSBBdXggVGVzdGVkIFNwZWFrZXJzggIUMTg0NDUwODE5MDM2NjAxMzE2ODaqAh5vbGQgc3BlYWtlciB3LyBhbm0gYXVpZGlvIGphY2uyAiISHm9sZCBzcGVha2VyIHcvIGFubSBhdWlkaW8gamFjayAB0AIA2gKHA0VxSUNDdUlCUVVSRVlsZGxXa3N0TjNoMVMxTjBOak14U2xSQlFWOWFSalZmTFVGdk0ySnljVU5QWkZKdVQwdFNYMk5GWVVsSE1rRlJiVU5VUjFJdFNHRnRWazAzVVdOclpEVmpaRVZwYkZkQ1FubFNZbFI0UjNkSGFGSnBZMjlZVEZNM05rRTVjWEJ5U1RZd0xYaE1jbXR2YjBkbE5UTTVha0ZKUkVaNWRVZGZPRUpQZVdGbE0zWXROR1pZVTBKME9HbFhNRGN6U0RSbVVsOHlSRnBHU2t4UlIxaERVVlV5WjAxVmFucDViRTVMWW1sR2RETjBiWGxMV2xKSUxVZElSMEpTVlRaNVRXNXpkRlJMYm1KSFNUTmFMVFJ0YWpWbFpuWjZSVVJ0TFVOa1dXbFNiMnN5WnhJWFNHOUZXV0ZmWlV0RWMxTnBOVTV2VUY5TVpYYzRRVmthSWtGSVRqQkZOMGMzUzNOVllXcEVhREJMZFdoWGRXSmxkRkZ4WjJGU1ZYWnRia0XiAjBBSFA3dWY0eU16ei1fRERVWHpJdkJSZGVEVjlaT0l3RDdBOjE3OTY3NjgwMzI1ODLwAgAglsTQkwc), x1
+- [PCM5102A Aux Stereo Digital Audio DAC Decoder](https://www.amazon.com/dp/B0HQCQXQ93?ie=UTF8&adgrpid=202657892292&tag=smgglusdsadts-20&hvocijid=2030604714990893544--&lv=shuf&hvadid=812934250720&hvptwo=&hvtargid=kwl-2484167636399&hvpone=&plpRedirect=mhFallback&hvrand=2030604714990893544&hydadcr=12249_13715849_2515211&hvcampaign=23942116274&hvext=441486696402&ref_=&channelId=500&hvnetw=g&hvlocphy=9016851&hvlocint=&hvpos=&ASIN=B0HQCQXQ93&hvdev=c&s=bazaar&hvexpln=0&language=en_US&hvqmt=a&mcid=&hvdvcmdl=), x1
+  
+Once all of the hardware is gathered, you will need to solder/connect components together to create the physical board and maze systems. Detailed instructions on how to do so can be found in the following repository: [SwayPlay Hardware Configuration Guide](https://github.com/margwoz/SwayPlay-A-Weight-Controlled-Laybrinth-Game-Hardware-Setup)
 
-Once all of the hardware is gathered, you will need to solder/connect components together to create the interior of the fitness board.
+### 1.2.2 Hardware System Architecture
 
-The required connections are:
-
-- 4 × load cell to amplifier
-- 4 × amplifier to microcontroller
-- 1 × ESP32-C6 module to microcontroller
-
-For specific information regarding the pins used to connect everything, refer to `FitnessBoard.ioc`.
-
-When finished, the interior of your board should look like this:
-![Fitness board interior](images/boardInterior.png)
-
-### 1.2.2 Labyrinth Hardware
-
-The maze used for this section of the project can be purchased at the following [link](https://www.ebay.com/itm/177732530189?_skw=wii+fit+balance+board&itmmeta=01KJGSASZXXFDDGD6SJ27SKPQ2&hash=item2961af300d%3Ag%3Aw7IAAeSw%7EZFoSEGw&itmprp=enc%3AAQALAAAA0GfYFPkwiKCW4ZNSs2u11xBz%2FSXgu4khmuCeOoxueXmSgzKVkBHzzLivjBf4%2F1oBXaNBorr5uxXBg9XEKw0ZWKimChFLnQfL%2B9wiy0a4QVBwBkpmWvHMyNyuqe7N8YFBYlp3160c%2BYhalSCD3dyNo0J4gBOBvDy8f1AafMkaljoruLlBBZ2Z%2BBE0tpKdKSwFYURG4zCmqkxCSLQFLairOdMxon5U3C70hC64%2B2fj6kyJf9%2FEWhZm2lvM0m6FtzKbBhiA%2F%2BhzwpOxQ00hT257MCs%3D%7Ctkp%3ABk9SR5Cgq5mUZw&LH_BIN=1).
-
-You will need:
-
-- 2 × stepper motors (200 steps/rev)
-- 1 × MAX7219 4×8×8 LED matrix display
-- 1 × IR beam break sensor (50 cm)
-- 1 × speaker
-- 1 × PCM5102A Aux Stereo Digital Audio DAC Decoder
-- 1 × ESP32-C6
-- 1 × STM32 L4R5ZITXP microcontroller
-
-Once all of the hardware is gathered, you will need to solder/connect components together to interface with the maze.
-
-The required connections are:
-
-- 1 × ESP32-C6 module to microcontroller
-- 1 × audio DAC decoder to microcontroller
-- 1 × audio DAC decoder to speaker
-- 1 × beam break sensor to microcontroller
-- 2 × stepper motors to microcontroller
-- 1 × LED matrix display to microcontroller
-
-For specific information regarding the pins used to connect everything, refer to `maze_test.ioc`.
-
-When finished, the your labyrinth should look like this:
-![Laybrinth example](images/AnnotatedMazeSetup.png)
-
-### 1.2.3 Hardware System Architecture
-
-The final hardware system architecure is as follows:
+Once connected, the final hardware system architecure is as follows:
 ![Final System Hardware Architecture](images/FinalHardwareSystemArchitecture.png)
 
 # 2. Running the Project
@@ -133,7 +92,7 @@ In order to get the code running, it must first be flashed to its respective mic
 
 Use the following steps to flash your microcontroller:
 
-1. Download the Driver folder associated with the microcontroller you’re flashing.
+1. Download the Driver folder associated with the microcontroller you’re flashing. (xyz for abc, abc for xyz)
 2. Open **STM32CubeIDE**.
 3. Click the blue **Create/Import STM32 Project** button.
 ![FSTM32CubeIDE Landing Page](images/ImportButton.png)
