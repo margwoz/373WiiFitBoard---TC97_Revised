@@ -154,11 +154,11 @@ This section serves to highlight how the fitness board and maze interact at a so
 
 ## 5.1 Fitness Board System Architecture
 
-![software overview](images/FitnessBoardSysArch.pdf)
+![software overview](images/BoardSysArch.png)
 
 ## 5.2 Labyrinth System Architecture
 
-![Maze state contorl](images/MazeSystemArch.pdf)
+![Maze state contorl](images/MazeSysArch.png)
 
 # 6. Frequently Asked Questions (FAQs)
 
