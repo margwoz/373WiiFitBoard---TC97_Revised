@@ -174,7 +174,7 @@ You can modify the `main.c` file associated with the fitness board to print read
 
 You can use the Arduino terminal or `printf` function to view what is being sent across channels. See this [guide](https://www.pleasedontcode.com/blog/debugging-the-esp32-via-wi-fi) for tips and tricks for debugging wireless communication.
 
-### My STM microcontroller won’t flash. What should I do?
+### My ST Microcontroller won’t flash. What should I do?
 
 If your microcontroller won’t flash, first try swapping out your USB cable. Sometimes the buggy connection is from the cable and isn’t reflective of a problem with the microcontroller itself.
 
