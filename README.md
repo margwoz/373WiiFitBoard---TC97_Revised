@@ -36,7 +36,7 @@ The goal of the project is to create a physical, responsive labyrinth that trans
 
 5. [System Architecture](#5-system-architecture)  
    - 5.1. [Fitness Board System Architecture](#51-fitness-board-system-architecture)  
-   - 5.2. [Labyrinth Control Flow](#52-labyrinth-control-flow)  
+   - 5.2. [Labyrinth System Architecture](#52-labyrinth-system-architecture)  
 
 6. [Frequently Asked Questions (FAQs)](#6-frequently-asked-questions-faqs)  
 
