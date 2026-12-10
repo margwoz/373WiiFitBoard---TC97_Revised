@@ -72,7 +72,7 @@ You will need:
 - [Stepper motors (200 steps/rev)](https://www.sparkfun.com/stepper-motor-32-oz-in-200-steps-rev-1200mm-wire.html?utm_source=google&utm_medium=cpc&utm_campaign=Generic+%7C+PMax&utm_term=%7Badtype%7D&utm_content=Brand&gad_source=1&gad_campaignid=17479024039&gbraid=0AAAAADsj4ETyYfBOpwrX5B2uTW5jI4Cfc&gclid=CjwKCAiA8t7YBhB2EiwAzCSaBAzjBKbQakhhm1dQpdZXXa6z9cYqHDgJyuJn-JoJX8v1c-toFH5wXxoCtv0QAvD_BwE), x2
 - [MAX7219 4×8×8 LED matrix display](https://www.amazon.com/HiLetgo-MAX7219-Arduino-Microcontroller-Display/dp/B07FFV537V/ref=pd_lpo_d_sccl_2/146-6670170-4398537?pd_rd_w=5bU2R&content-id=amzn1.sym.4c8c52db-06f8-4e42-8e56-912796f2ea6c&pf_rd_p=4c8c52db-06f8-4e42-8e56-912796f2ea6c&pf_rd_r=5HQHY2EKVPB3TH4T62CY&pd_rd_wg=m9tBL&pd_rd_r=5a84c964-ff1f-40bc-8641-33425fc5c6bb&pd_rd_i=B07FFV537V&psc=1), x1
 - [IR beam break sensor (50 cm)](https://www.dfrobot.com/product-2388.html?srsltid=AY6E961tfiw7zGPnOr_Ih_mdU2VXBHvwmS2gleyds1XtcUBbfMbZ1sHB), x1
-- [Audio jack enabled speaker]([https://www.google.com/search?q=old+speaker+w%2F+anm+auidio+jack&rlz=1C1YTUH_enUS1070US1071&oq=old+speaker+w%2F+anm+auidio+jack&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQIRgKGKABMgkIAhAhGAoYoAEyCQgDECEYChigATIJCAQQIRgKGKsCMgkIBRAhGAoYqwIyCQgGECEYChirAjIHCAcQIRiPAjIHCAgQIRiPAtIBCDQzNjNqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8#sv=CAYSsgUSACKtBQoUMTA2OTQ0ODY5MDkwMTQ0NTE4MjQaEzc5MzI2NDQ1Nzc1MTIzNzU2NTYiEzc5MzI2NDQ1Nzc1MTIzNzU2NTZKAmhnoAEd6gFCVmludGFnZSBTb255IFNycy1wMyBTcGVha2VyIFdhbGttYW4gTWluaSAzLjVtbSBBdXggVGVzdGVkIFNwZWFrZXJzggIUMTg0NDUwODE5MDM2NjAxMzE2ODaqAh5vbGQgc3BlYWtlciB3LyBhbm0gYXVpZGlvIGphY2uyAiISHm9sZCBzcGVha2VyIHcvIGFubSBhdWlkaW8gamFjayAB0AIA2gKHA0VxSUNDdUlCUVVSRVlsZGxXa3N0TjNoMVMxTjBOak14U2xSQlFWOWFSalZmTFVGdk0ySnljVU5QWkZKdVQwdFNYMk5GWVVsSE1rRlJiVU5VUjFJdFNHRnRWazAzVVdOclpEVmpaRVZwYkZkQ1FubFNZbFI0UjNkSGFGSnBZMjlZVEZNM05rRTVjWEJ5U1RZd0xYaE1jbXR2YjBkbE5UTTVha0ZKUkVaNWRVZGZPRUpQZVdGbE0zWXROR1pZVTBKME9HbFhNRGN6U0RSbVVsOHlSRnBHU2t4UlIxaERVVlV5WjAxVmFucDViRTVMWW1sR2RETjBiWGxMV2xKSUxVZElSMEpTVlRaNVRXNXpkRlJMYm1KSFNUTmFMVFJ0YWpWbFpuWjZSVVJ0TFVOa1dXbFNiMnN5WnhJWFNHOUZXV0ZmWlV0RWMxTnBOVTV2VUY5TVpYYzRRVmthSWtGSVRqQkZOMGMzUzNOVllXcEVhREJMZFdoWGRXSmxkRkZ4WjJGU1ZYWnRia0XiAjBBSFA3dWY0eU16ei1fRERVWHpJdkJSZGVEVjlaT0l3RDdBOjE3OTY3NjgwMzI1ODLwAgAglsTQkwc](https://www.amazon.com/dp/B07LB9XX63?plpRedirect=mhFallback&ref=clp_hp_h_pc)), x1
+- [Audio jack enabled speaker](https://www.amazon.com/dp/B07LB9XX63?plpRedirect=mhFallback&ref=clp_hp_h_pc), x1
 - [PCM5102A Aux Stereo Digital Audio DAC Decoder](https://www.amazon.com/dp/B0HQCQXQ93?ie=UTF8&adgrpid=202657892292&tag=smgglusdsadts-20&hvocijid=2030604714990893544--&lv=shuf&hvadid=812934250720&hvptwo=&hvtargid=kwl-2484167636399&hvpone=&plpRedirect=mhFallback&hvrand=2030604714990893544&hydadcr=12249_13715849_2515211&hvcampaign=23942116274&hvext=441486696402&ref_=&channelId=500&hvnetw=g&hvlocphy=9016851&hvlocint=&hvpos=&ASIN=B0HQCQXQ93&hvdev=c&s=bazaar&hvexpln=0&language=en_US&hvqmt=a&mcid=&hvdvcmdl=), x1
   
 Once all of the hardware is gathered, you will need to solder/connect components together to create the physical board and maze systems. Detailed instructions on how to do so can be found in the following repository: [SwayPlay Hardware Configuration Guide](https://github.com/margwoz/SwayPlay-A-Weight-Controlled-Laybrinth-Game-Hardware-Setup)
@@ -80,6 +80,7 @@ Once all of the hardware is gathered, you will need to solder/connect components
 ### 1.2.2 Hardware System Architecture
 
 Once connected, the final hardware system architecure is as follows:
+
 ![Final System Hardware Architecture](images/FinalHardwareSystemArchitecture.png)
 
 # 2. Running the Project
@@ -95,11 +96,14 @@ Use the following steps to flash your microcontroller:
 1. Download the Driver folder associated with the microcontroller you’re flashing. (xyz for abc, abc for xyz)
 2. Open **STM32CubeIDE**.
 3. Click the blue **Create/Import STM32 Project** button.
+
+
 ![FSTM32CubeIDE Landing Page](images/ImportButton.png)
-4. Select **STM32CubeMX/STM32CubeIDE Project** from the dropdown.
-5. Click **Next**.
-6. Select the downloaded file as the import source.
-7. Click **Finish**.
+
+5. Select **STM32CubeMX/STM32CubeIDE Project** from the dropdown.
+6. Click **Next**.
+7. Select the downloaded file as the import source.
+8. Click **Finish**.
 
 ![Import files](images/BuildAndRun.gif)
 
@@ -109,7 +113,9 @@ At this point, the project should be open in your application. Once open, do the
 2. Select **Project** from the menu bar.
 3. Select **Build All** from the dropdown.
 4. Fix any compile errors that appear on the terminal. If set up correctly, you should get the following output when buidling your code.
+   
 ![BuildingYourCode](images/BuildCode.gif)
+
 6. Click **Run** from the menu bar.
 7. Click **Run As** and select **STM32 [your microcontroller] C/C++ Application**.
 8. Disconnect your microcontroller.
@@ -150,15 +156,34 @@ Congratulations, your fitness board and labyrinth are now tared and connected. T
 
 # 5. System Architecture
 
-This section serves to highlight how the fitness board and maze interact at a software level, with a specific emphasis placed on the maze side control logic.
+This section serves to highlight how the fitness board and maze interact at a software level, with a specific emphasis placed on the maze side control logic. Both diagrams are color-coded as follows:
+### Diagram Color Guide
+
+| Color |
+| :--- |
+| ![](https://img.shields.io/badge/External%20Signals-FFC2C2?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Data%20Transmission-FFD9C2?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Timer%20Controls-FFE7C2?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Calculations-FFF3C2?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Previous%20State-E4FFC2?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Display%20Settings-D9F4CD?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Pin%20Sets-C2FFE1?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Motor%20Controls-CAF5F7?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Beam%20Break%20Controls-C2F6FF?style=for-the-badge) | 
+| ![](https://img.shields.io/badge/Current%20State-C2DCFF?style=for-the-badge) |
+| ![](https://img.shields.io/badge/End%20of%20Game-C2CDFF?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Audio%20Output-D8C7FA?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Conditional%20Statements-EDCBF6?style=for-the-badge) |
+| ![](https://img.shields.io/badge/Passed%20Data-FFC2E8?style=for-the-badge) |
+
 
 ## 5.1 Fitness Board System Architecture
 
-![software overview](images/BoardSysArch.png)
+![software overview](images/UpdatedBoardArch.png)
 
 ## 5.2 Labyrinth System Architecture
 
-![Maze state contorl](images/MazeSysArch.png)
+![Maze state contorl](images/UpdatedMazeArch.png)
 
 # 6. Frequently Asked Questions (FAQs)
 
